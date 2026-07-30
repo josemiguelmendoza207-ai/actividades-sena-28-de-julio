@@ -1,0 +1,2 @@
+Dead zone es un intervalo de tiempo en la ejecución de un programa que va desde el inicio del ámbito de un bloque hasta el momento en que una variable  es inicializada explícitamente por el motor de JavaScript.
+Durante este período, la variable está registrada en memoria (existe en el entorno de léxico o Lexical Environment), pero está marcada con un estado interno de "no inicializada". Cualquier intento de lectura o escritura sobre ella provocará un error fatal en tiempo de ejecución.
